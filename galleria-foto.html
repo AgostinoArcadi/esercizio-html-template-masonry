@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template Masonry</title>
+
+    <style>
+        body {
+            width: 900px;
+            margin: auto;
+            padding: 0px 25px;
+        }
+
+        .gallery {
+            column-count: 3;
+            column-gap: 15px;
+        }
+
+        .gallery img {
+            /*100% dello spazio in cui si trovano*/
+            width: 100%;
+            height: auto;
+            border: 2px solid #ddd;
+            margin: 4px 0px;
+        }
+
+        h1 {
+            text-align: center;
+            font-family: sans-serif;
+        }
+
+        h2 {
+            text-align: center;
+            font-family: serif;
+            font-weight: 100;
+            font-style: italic;
+        }
+
+        @media (max-width: 1015px) {
+            body {
+                width: 90%;
+            }
+        }
+
+        @media (max-width: 850px) {
+            .gallery {
+                column-count: 2;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .gallery {
+                column-count: 1;
+            }
+
+            .gallery img {
+                margin: 6px 0px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>La Mia Galleria di Foto</h1>
+    <h2>Layout</h2>
+    <div class="gallery">
+        <img src="foto/arance.webp" alt="Foto arancia verticale">
+        <img src="foto/mele.jpg" alt="Foto mele orizzontale">
+        <img src="foto/banane.jpg" alt="Foto banane orizzontale">
+        <img src="foto/fragole.jpeg" alt="Foto fragole orizzontale">
+        <img src="foto/kiwi.jpeg" alt="Foto kiwi orizzontale">
+        <img src="foto/ananas.jpg" alt="Foto ananas verticale">
+        <img src="foto/uva.jpg" alt="Foto uva verticale">
+        <img src="foto/pere.jpg" alt="Foto pere orizzontale">
+        <img src="foto/ciliegie.png" alt="Foto ciliegie orizzontale">
+    </div>
+</body>
+
+</html>
